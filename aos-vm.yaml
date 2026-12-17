@@ -8,7 +8,6 @@ variables:
   ROOTFS_REF_VERSION: "6.1.2"
 
   # meta layers revisions
-  POKY_REV: "4fb7016a07507683359ebd620f1951fd5ea44bfa"
   META_OPENEMBEDDED_REV: "0f00f8b9a21950640da8c5707343e5540133f86e"
   META_VIRTUALIZATION_REV: "c141b3cd60ad3a1bbab22b4884742d4c082beda6"
   META_SECURITY_REV: "b13f1705d723650de61277670c8a76aadea4cfdd"
@@ -47,10 +46,6 @@ variables:
 common_data:
   # Sources used by all nodes
   common_sources: &COMMON_SOURCES
-    - type: git
-      url: "https://git.yoctoproject.org/poky"
-      rev: "%{POKY_REV}"
-
     - type: git
       url: "https://git.openembedded.org/meta-openembedded"
       rev: "%{META_OPENEMBEDDED_REV}"
@@ -589,13 +584,12 @@ parameters:
     "yes":
       overrides:
         variables:
-          POKY_REV: "scarthgap"
-          META_OPENEMBEDDED_REV: "scarthgap"
-          META_VIRTUALIZATION_REV: "scarthgap"
-          META_SECURITY_REV: "scarthgap"
-          META_SELINUX_REV: "scarthgap"
-          META_ARM_REV: "scarthgap"
-          META_AWS_REV: "scarthgap"
+          META_OPENEMBEDDED_REV: "wrynose"
+          META_VIRTUALIZATION_REV: "wrynose"
+          META_SECURITY_REV: "wrynose"
+          META_SELINUX_REV: "wrynose"
+          META_ARM_REV: "wrynose"
+          META_AWS_REV: "wrynose"
           META_AOS_REV: "develop"
           META_AOS_VM_REV: "develop"
 
