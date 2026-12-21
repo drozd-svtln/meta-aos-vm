@@ -73,8 +73,8 @@ common_data:
       rev: "%{META_SELINUX_REV}"
 
     - type: git
-      url: "https://github.com/aosedge/meta-aos"
-      rev: "%{META_AOS_REV}"
+      url: "https://github.com/drozd-svtln/meta-aos"
+      rev: "wrynose_vm_dev"
 
     - type: git
       url: "https://github.com/drozd-svtln/meta-aos-vm"
