@@ -21,12 +21,12 @@ RDEPENDS:${PN} += "\
 
 do_install:append() {
     install -d ${D}${sysconfdir}/sysctl.d
-    install -m 0644 ${WORKDIR}/ipforwarding.conf ${D}${sysconfdir}/sysctl.d
+    install -m 0644 ${UNPACKDIR}/ipforwarding.conf ${D}${sysconfdir}/sysctl.d
 
     install -d ${D}${sysconfdir}/aos
     # resources-benchmark.cfg additionally adds a victoria-metrics resource (only VictoriaMetrics
     # runs on the main node - see meta-aos's aos-image.inc).
-    install -m 0644 ${WORKDIR}/${@bb.utils.contains('DISTRO_FEATURES', 'benchmark', 'resources-benchmark.cfg', 'resources.cfg', d)} \
+    install -m 0644 ${UNPACKDIR}/${@bb.utils.contains('DISTRO_FEATURES', 'benchmark', 'resources-benchmark.cfg', 'resources.cfg', d)} \
         ${D}${sysconfdir}/aos/resources.cfg
 
     if ${@bb.utils.contains('DISTRO_FEATURES', 'benchmark', 'true', 'false', d)}; then

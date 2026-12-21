@@ -11,5 +11,5 @@ SRC_URI += " \
 
 do_install:append() {
     install -d ${D}${sysconfdir}/systemd/network/
-    install -m 0644 ${WORKDIR}/veth.network ${D}${sysconfdir}/systemd/network/20-veth.network
+    install -m 0644 ${UNPACKDIR}/veth.network ${D}${sysconfdir}/systemd/network/20-veth.network
 }
