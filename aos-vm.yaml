@@ -59,8 +59,6 @@ common_data:
 
     - type: git
       url: "https://git.yoctoproject.org/meta-yocto"
-      subdir: meta-yocto-bsp
-      dir: "%{YOCTOS_WORK_DIR}/meta-yocto-bsp"
       rev: "%{META_YOCTO_REV}"
 
     - type: git
