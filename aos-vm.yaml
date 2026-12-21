@@ -175,6 +175,7 @@ components:
     sources: *COMMON_SOURCES
     builder:
       type: yocto
+      base_distro: openembedded-core
       work_dir: "build-%{NODE_TYPE}"
       conf:
         - *COMMON_CONF
