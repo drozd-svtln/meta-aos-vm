@@ -94,8 +94,8 @@ common_data:
     # Deploy grub configuration
     - [EXTRA_IMAGEDEPENDS:append, " grub-config"]
 
-    # Configure log dir to be stored in persistent storage
-    - [VOLATILE_LOG_DIR, "no"]
+    # Configure log dir to be stored in persistent storage (replaces VOLATILE_LOG_DIR = "no")
+    - [FILESYSTEM_PERMS_TABLES:remove, "files/fs-perms-volatile-log.txt"]
 
     # SELinux config
     - [DISTRO_FEATURES:append, " acl xattr pam selinux"]
